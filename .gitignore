@@ -1,0 +1,27 @@
+# Credentials & Secrets
+supabase password.txt
+*.env
+.env.*
+
+# Personal Notes & Scratch Files
+notes.txt
+notes 2.txt
+stuff.txt
+
+# Images / Assets
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.svg
+*.webp
+
+# Old / Unused Code
+code.js
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
